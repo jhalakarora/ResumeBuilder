@@ -1,8 +1,6 @@
 const form = document.querySelector(".form");
 
-// Update resume preview
 function updateResume() {
-
     document.getElementById("pName").innerText =
         document.getElementById("name").value || "Name";
 
@@ -36,10 +34,8 @@ function updateResume() {
 }
 
 function showEducation() {
-
     let entries = document.querySelectorAll("#education .entry");
     let result = "";
-
     entries.forEach(function(entry) {
         let degree = entry.querySelector(".degree").value;
         let college = entry.querySelector(".college").value;
@@ -53,14 +49,11 @@ function showEducation() {
 }
 
 function showProjects() {
-
     let entries = document.querySelectorAll("#projects .entry");
     let result = "";
-
     entries.forEach(function(entry) {
         let name = entry.querySelector(".projectName").value;
         let desc = entry.querySelector(".projectDesc").value;
-
         result += "<p><b>" + name + "</b><br>" + desc + "</p>";
     });
 
@@ -68,10 +61,8 @@ function showProjects() {
 }
 
 function showExperience() {
-
     let entries = document.querySelectorAll("#experience .entry");
     let result = "";
-
     entries.forEach(function(entry) {
         let job = entry.querySelector(".job").value;
         let company = entry.querySelector(".company").value;
@@ -91,7 +82,7 @@ function addEntry(section, html) {
     updateResume();
 }
 
-// Add buttons
+//add button
 document.addEventListener("click", function(event) {
 
     if (event.target.id === "addEducation") {
@@ -126,7 +117,6 @@ document.addEventListener("click", function(event) {
             </div>
         `);
     }
-
 });
 
 //remove button
@@ -154,7 +144,6 @@ function saveData() {
 
 function loadData() {
     let saved = localStorage.getItem("resumeValues");
-
     if (saved) {
         let data = JSON.parse(saved);
 
@@ -167,7 +156,6 @@ function loadData() {
             form.innerHTML = oldForm;
         }
     }
-
     updateResume();
 }
 
