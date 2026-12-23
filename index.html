@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Resume Builder</h1>
+
+    <div class="container">
+        <div class="form">
+            <h2>Details</h2>
+
+            <label>Name</label>
+            <input type="text" id="name">
+
+            <label>Email</label>
+            <input type="email" id="email">
+
+            <label>Phone</label>
+            <input type="text" id="phone">
+
+            <label>Address</label>
+            <input type="text" id="address">
+
+            <label>About Me</label>
+            <textarea id="about"></textarea>
+
+            <h3>Education</h3>
+            <div id="education">
+                <div class="entry">
+                    <input type="text" class="degree" placeholder="Degree">
+                    <input type="text" class="college" placeholder="College">
+                    <input type="text" class="year" placeholder="Year">
+                    <button type="button" class="remove">Remove</button>
+                </div>
+            </div>
+            <button type="button" id="addEducation">Add Education</button>
+
+            <h3>Skills</h3>
+            <textarea id="skills" placeholder="Enter your skills"></textarea>
+
+            <h3>Projects</h3>
+            <div id="projects">
+                <div class="entry">
+                    <input type="text" class="projectName" placeholder="Project Name">
+                    <textarea class="projectDesc" placeholder="Description"></textarea>
+                    <button type="button" class="remove">Remove</button>
+                </div>
+            </div>
+            <button type="button" id="addProject">Add Project</button>
+
+            <h3>Experience</h3>
+            <div id="experience">
+                <div class="entry">
+                    <input type="text" class="job" placeholder="Job Role">
+                    <input type="text" class="company" placeholder="Company">
+                    <input type="text" class="duration" placeholder="Duration">
+                    <textarea class="jobDesc" placeholder="Description"></textarea>
+                    <button type="button" class="remove">Remove</button>
+                </div>
+            </div>
+            <button type="button" id="addExperience">Add Experience</button>
+
+            <h3>Customisation</h3>
+
+            <label>Template</label>
+            <select id="template">
+                <option value="style1">Style 1</option>
+                <option value="style2">Style 2</option>
+            </select>
+
+            <label>Accent Colour</label>
+            <input type="color" id="color" value="#315b70">
+
+            <label>Font</label>
+            <select id="font">
+                <option value="Arial">Arial</option>
+                <option value="Georgia">Georgia</option>
+                <option value="Verdana">Verdana</option>
+            </select>
+
+        </div>
+
+        <div class="preview">
+            <h2>Resume Preview</h2>
+            <button type="button" onclick="window.print()">Download PDF</button>
+
+            <div id="resume">
+                <div class="header">
+                    <h1 id="pName">Name</h1>
+                    <p id="pContact">Email | Phone | Address</p>
+                </div>
+
+                <h3>About Me</h3>
+                <p id="pAbout"></p>
+
+                <h3>Education</h3>
+                <div id="pEducation"></div>
+
+                <h3>Skills</h3>
+                <p id="pSkills"></p>
+
+                <h3>Projects</h3>
+                <div id="pProjects"></div>
+
+                <h3>Experience</h3>
+                <div id="pExperience"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

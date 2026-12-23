@@ -1,0 +1,175 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #936a82;
+    margin: 0;
+    color: #222;
+}
+
+body > h1 {
+    text-align: center;
+    background-color: #7d0a0a;
+    color: white;
+    padding: 20px;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+.form, .preview {
+    background: white;
+    padding: 20px;
+    width: 50%;
+    border-radius: 0;
+}
+/* Making the form compact */
+
+.form {
+    padding: 12px;
+}
+
+.form h2 {
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+.form h3 {
+    font-size: 15px;
+    margin: 8px 0 5px;
+}
+
+.form label {
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+
+.form input,
+.form textarea,
+.form select {
+    font-size: 12px;
+    padding: 6px 8px;
+    margin: 3px 0 7px;
+}
+
+.form textarea {min-height: 45px;}
+.form button {font-size: 12px; padding: 6px 10px; margin: 4px 0;}
+
+.form .entry {
+    padding: 6px;
+    margin: 5px 0;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 9px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 0;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+textarea {
+    height: 60px;
+}
+
+button {
+    background-color: #315b70;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    border-radius: 0;
+}
+
+button:hover {
+    background-color: #203f50;
+}
+
+.entry {
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.remove {
+    background-color: #b44343;
+}
+
+#resume {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 25px;
+    margin-top: 15px;
+    min-height: 700px;
+}
+
+.header {
+    text-align: center;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 15px;
+}
+
+.header h1 {
+    color: var(--accent);
+}
+
+#resume h3 {
+    color: var(--accent);
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.style2 .header {
+    text-align: left;
+    background: var(--accent);
+    color: white;
+    padding: 20px;
+}
+
+.style2 .header h1 {
+    color: white;
+}
+
+@media (max-width: 800px) {
+    .container {flex-direction: column; }
+
+    .form, .preview {width: auto; }
+}
+
+@media print {
+    body > h1, .form, .preview > h2, .preview > button {
+        display: none;
+    }
+
+    body, .container, .preview {
+        margin: 0;
+        padding: 0;
+        background: white;
+        display: block;
+        width: 100%;
+    }
+
+    #resume {
+        border: none;
+        margin: 0;
+        min-height: 0;
+        padding: 15mm;
+    }
+
+    @page {
+        size: A4;
+        margin: 0;
+    }
+}
